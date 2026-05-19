@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pen Reviews</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<h1>Office Supplies Stationary</h1>
+
+
+<section class="hero">
+  <img src="head.jpg" alt="Pens">
+  <div class="hero-text">
+    <h2>My Selection of Pens</h2>
+    <p>With all the many selections of pens, which one is MY ‘right’ one? Discover the Best Pens for Everyday Writing</p>
+  </div>
+</section>
+
+
+<nav class="sub-nav">
+  <div class="nav-header">
+    <h2>☰</h2> <!-- hamburger icon -->
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="muji.html">MUJI Pen</a></li>
+    <li><a href="papermate.html">Paper Mate</a></li>
+    <li><a href="uniball.html">Uni-Ball</a></li>
+    <li><a href="resume.html">Resume</a></li>
+  </ul>
+</nav>
+
+
+<main class="container">
+  <h3>I will be ranking the following pens based on quality, durability, lack of bleed-through paper, and smudge resistance. From opinionated likes and dislikes, i will create a 'bottom line' and rating based on real research as well- raw opinions and honest reviews. I selected three people, some with fair knowledge, little, and no knowledge when it comes to stationary, pens.</h3>
+
+
+</main>
+
+<section class="usability">
+  <div class="usability-box">
+    <h2>Usability Testing</h2>
+
+    <p>This website was tested on mobile devices with multiple users to evaluate navigation, readability, and overall user experience.</p>
+
+    <h3>What I Tested</h3>
+    <ul>
+      <li>Navigation between pen sections</li>
+      <li>Clarity of content and layout</li>
+      <li>Ease of scrolling on mobile</li>
+    </ul>
+
+    <h3>Key Feedback</h3>
+    <ul>
+      <li>Navigation was slightly hard to notice</li>
+      <li>Some text sections felt too long on mobile</li>
+      <li>Images helped but could be spaced better</li>
+    </ul>
+
+    <h3>Improvements Made</h3>
+    <ul>
+      <li>Improved spacing between sections</li>
+      <li>Adjusted text size for readability</li>
+      <li>Made navigation more visible</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+  const menu = document.querySelector(".nav-header");
+  const links = document.querySelector(".nav-links");
+
+  menu.addEventListener("click", () => {
+    links.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
